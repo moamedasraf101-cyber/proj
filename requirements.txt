@@ -1,0 +1,5 @@
+gradio>=6.0
+chromadb>=1.0
+pypdf>=5.0
+python-docx>=1.1   # optional, only for .docx uploads
+mlflow>=3.0,<4      # optional, experiment tracking + UI (app runs fine without it)

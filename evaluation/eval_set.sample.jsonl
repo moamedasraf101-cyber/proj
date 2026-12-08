@@ -1,0 +1,3 @@
+{"question": "What is the refund period?", "lang": "en", "expected_doc": "your_document.pdf", "reference": "Refunds are accepted within 30 days.", "must_include": ["30 days"]}
+{"question": "ما هي مدة الاسترجاع؟", "lang": "ar", "expected_doc": "your_document.pdf", "must_include": ["30"]}
+{"question": "Who do I contact for support?", "lang": "en"}
